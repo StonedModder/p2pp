@@ -1,3 +1,11 @@
+<!-- unleashedapi -->
+<p align="center">
+  <a href="https://unleashedapi.com/?utm_source=github&utm_medium=readme&utm_campaign=stonedmodder&utm_content=p2pp">
+    <img src="https://raw.githubusercontent.com/StonedModder/unleashedapi/main/assets/banner.png" alt="UnleashedAPI — uncensored OpenAI-compatible AI API. Free to start." width="100%">
+  </a><br>
+  <a href="https://unleashedapi.com/?utm_source=github&utm_medium=readme&utm_campaign=stonedmodder&utm_content=p2pp"><strong>UnleashedAPI</strong></a> — uncensored OpenAI-compatible models. Free to start, no prompt logging.
+</p>
+
 # NOTE - The original repo was deleted without warning, leaving everyone in the dust. This repo is going to be as close of an exact clone as possible. If there is anything missing and you can share it, please do so. 
 
 # p2pp - **Palette2 Post Processing tool for PrusaSlicer/Slic3r PE**
